@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-01T09:34:53.636Z",
+ "updatedAt": "2026-12-01T19:23:48.601Z",
  "mode": "otomatis",
  "gold": {
   "price": 2653000,
@@ -17,12 +17,9 @@
   "Overpass gagal untuk Jakarta Utara: The operation was aborted due to timeout",
   "Overpass gagal untuk BSD City, Tangerang Selatan: The operation was aborted due to timeout",
   "Overpass gagal untuk Serpong, Tangerang: The operation was aborted due to timeout",
-  "Overpass gagal untuk Alam Sutera, Tangerang: The operation was aborted due to timeout",
+  "Overpass gagal untuk Alam Sutera, Tangerang: HTTP 504",
   "Overpass gagal untuk Ciputat, Tangerang Selatan: The operation was aborted due to timeout",
   "Overpass gagal untuk Bintaro, Tangerang Selatan: The operation was aborted due to timeout",
-  "Overpass gagal untuk Kota Tangerang: The operation was aborted due to timeout",
-  "Overpass gagal untuk Bekasi: The operation was aborted due to timeout",
-  "Overpass gagal untuk Depok: The operation was aborted due to timeout",
   "Overpass gagal untuk Bogor: The operation was aborted due to timeout",
   "Overpass gagal untuk Bandung: The operation was aborted due to timeout",
   "Overpass gagal untuk Semarang: The operation was aborted due to timeout",
@@ -31,9 +28,7 @@
   "Overpass gagal untuk Surabaya: The operation was aborted due to timeout",
   "Overpass gagal untuk Malang: The operation was aborted due to timeout",
   "Overpass gagal untuk Denpasar, Bali: The operation was aborted due to timeout",
-  "Overpass gagal untuk Medan: The operation was aborted due to timeout",
-  "Overpass gagal untuk Makassar: The operation was aborted due to timeout",
-  "Semua permintaan Overpass gagal. Memakai venue OSM bulan sebelumnya."
+  "Overpass gagal untuk Makassar: The operation was aborted due to timeout"
  ],
  "venues": [
   {
