@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T19:23:48.601Z",
+ "updatedAt": "2027-01-01T09:28:54.684Z",
  "mode": "otomatis",
  "gold": {
   "price": 2653000,
@@ -9,26 +9,15 @@
  },
  "osmCount": 0,
  "warnings": [
-  "Harga emas gagal diperbarui (baris 1 gram tidak ditemukan di halaman). Memakai nilai sebelumnya.",
-  "Overpass gagal untuk Jakarta Selatan: The operation was aborted due to timeout",
-  "Overpass gagal untuk Jakarta Pusat: The operation was aborted due to timeout",
-  "Overpass gagal untuk Jakarta Barat: The operation was aborted due to timeout",
-  "Overpass gagal untuk Jakarta Timur: The operation was aborted due to timeout",
-  "Overpass gagal untuk Jakarta Utara: The operation was aborted due to timeout",
-  "Overpass gagal untuk BSD City, Tangerang Selatan: The operation was aborted due to timeout",
-  "Overpass gagal untuk Serpong, Tangerang: The operation was aborted due to timeout",
+  "Harga emas gagal diperbarui (HTTP 403). Memakai nilai sebelumnya.",
+  "Overpass gagal untuk Jakarta Barat: HTTP 504",
+  "Overpass gagal untuk Jakarta Utara: HTTP 504",
+  "Overpass gagal untuk BSD City, Tangerang Selatan: HTTP 504",
   "Overpass gagal untuk Alam Sutera, Tangerang: HTTP 504",
-  "Overpass gagal untuk Ciputat, Tangerang Selatan: The operation was aborted due to timeout",
-  "Overpass gagal untuk Bintaro, Tangerang Selatan: The operation was aborted due to timeout",
-  "Overpass gagal untuk Bogor: The operation was aborted due to timeout",
-  "Overpass gagal untuk Bandung: The operation was aborted due to timeout",
-  "Overpass gagal untuk Semarang: The operation was aborted due to timeout",
-  "Overpass gagal untuk Yogyakarta: The operation was aborted due to timeout",
-  "Overpass gagal untuk Solo: The operation was aborted due to timeout",
-  "Overpass gagal untuk Surabaya: The operation was aborted due to timeout",
-  "Overpass gagal untuk Malang: The operation was aborted due to timeout",
-  "Overpass gagal untuk Denpasar, Bali: The operation was aborted due to timeout",
-  "Overpass gagal untuk Makassar: The operation was aborted due to timeout"
+  "Overpass gagal untuk Ciputat, Tangerang Selatan: HTTP 504",
+  "Overpass gagal untuk Bintaro, Tangerang Selatan: HTTP 504",
+  "Overpass gagal untuk Bogor: HTTP 504",
+  "Overpass gagal untuk Bandung: HTTP 504"
  ],
  "venues": [
   {
